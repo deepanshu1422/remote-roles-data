@@ -1,0 +1,9 @@
+{
+  "title": "Remote AI Training Jobs: Pay by Field (Daily)",
+  "id": "deepanshuudhwani/remote-ai-training-jobs-pay",
+  "subtitle": "Open remote AI-training and expert roles with stated hourly pay, by field",
+  "description": "Remote roles listed on Job Hunt Daily (https://jobhuntdaily.com), refreshed regularly. Each row is an open remote role (mostly AI-training and expert evaluation work) with its field, the pay the listing states (usually an hourly USD range) and the date it was first seen.\n\nColumns: title, field, stated_pay, first_listed.\n\nDaily snapshots and the update script: https://github.com/deepanshu1422/remote-roles-data\nLive list with country eligibility per role: https://jobhuntdaily.com/remote-jobs\n\nPay figures are what each listing states, not verified earnings. License CC BY 4.0, credit Job Hunt Daily (jobhuntdaily.com).",
+  "licenses": [{"name": "CC-BY-4.0"}],
+  "keywords": ["employment", "jobs and career", "artificial intelligence", "tabular"],
+  "resources": [{"path": "remote-roles.csv", "description": "Latest open remote roles with stated pay"}]
+}
