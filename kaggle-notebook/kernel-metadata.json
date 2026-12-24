@@ -1,0 +1,15 @@
+{
+ "id": "deepanshuudhwani/remote-ai-training-pay-by-field",
+ "title": "Remote AI training pay by field",
+ "code_file": "pay-by-field.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": false,
+ "enable_gpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "deepanshuudhwani/remote-ai-training-jobs-pay"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}
