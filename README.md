@@ -17,11 +17,11 @@ Median of the low and high ends of the stated hourly pay range, per field.
 | design and media | 28 | $18 | $62 |
 | legal | 25 | $90 | $135 |
 | health and medicine | 25 | $70 | $102.5 |
-| engineering and CAD | 22 | $80 | $140 |
+| engineering and CAD | 21 | $80 | $140 |
 | data work | 20 | $8 | $165 |
 | finance | 18 | $75 | $102.5 |
 | science and research | 8 | $60 | $120 |
-| business and operations | 4 | $45 | $120 |
+| business and operations | 5 | $40 | $100 |
 | HR and recruiting | 3 | $40 | $65 |
 | teaching and tutoring | 2 | $130 | $130 |
 
