@@ -1,6 +1,7 @@
 title,field,stated_pay,first_listed
 Generalist AI trainer,business and operations,$21–$45 / hour,2026-12-22
 Paralegal and Law School Students,legal,$50–$100 / hour,2026-12-07
+Legal Expert - Antitrust and Competition,legal,$130 / hour,2026-12-25
 Medical Coder (CCS / CIC),health and medicine,$50–$70 / hour,2026-12-24
 Clinical Psychologist,health and medicine,$50–$70 / hour,2026-12-24
 Materials Science Expert,science and research,$60–$120 / hour,2026-12-24
@@ -41,12 +42,12 @@ CUDA Engineering Expert,software and engineering,$60–$120 / hour,2026-12-22
 Litigation Experts,legal,$130 / hour,2026-12-22
 HR & Staffing Experts,HR and recruiting,$100 / hour,2026-12-22
 Investment Banking Experts,finance,$150 / hour,2026-12-22
-Manufacturing Specialist (Fusion360 CAM),engineering and CAD,$60–$100 / hour,2026-12-22
 Insurance Experts,finance,$95 / hour,2026-12-22
-Autodesk Fusion CAM Expert,engineering and CAD,$60–$120 / hour,2026-12-22
+Manufacturing Specialist (Fusion360 CAM),engineering and CAD,$60–$100 / hour,2026-12-22
 Public Health Experts,health and medicine,$130 / hour,2026-12-22
-CAM Programmer (Autodesk Fusion),engineering and CAD,$80–$120 / hour,2026-12-22
+Autodesk Fusion CAM Expert,engineering and CAD,$60–$120 / hour,2026-12-22
 Chemical Engineering Experts,engineering and CAD,$105 / hour,2026-12-22
+CAM Programmer (Autodesk Fusion),engineering and CAD,$80–$120 / hour,2026-12-22
 Data Science Experts,science and research,$120 / hour,2026-12-22
 Open Source Maintainer / Core Contributor – Software Engineer,software and engineering,$150 / hour,2026-12-22
 "Senior Software Engineer, Backend (Node.js, TypeScript, Rust)",software and engineering,$50–$80 / hour,2026-12-22
@@ -75,7 +76,6 @@ Medical Writer (Pharmaceutical),health and medicine,$30–$60 / hour,2026-12-22
 "MLOps Engineer, LLM Performance (Kernels, Profiling, Serving)",software and engineering,$90–$120 / hour,2026-12-22
 Music Production Expert - Mandarin Chinese,design and media,$18–$54 / hour,2026-12-22
 Accounting Expert,finance,$95 / hour,2026-12-22
-Genomics & Cell Biology Specialist,science and research,$70–$100 / hour,2026-12-22
 Recruiter,HR and recruiting,$40–$55 / hour,2026-12-22
 Cybersecurity Challenge Expert (TryHackMe),software and engineering,$60–$120 / hour,2026-12-22
 Audit and Controls Reviewer,finance,$30–$90 / hour,2026-12-22
@@ -88,7 +88,6 @@ Directional Surveyor / Drilling Engineer (Magnetic Single-Shot and Multi-Shot Fi
 FP&A Analyst,finance,"$180,000–$240,000 / year",2026-12-22
 "Sensors, Electronics, and Communications SME",engineering and CAD,$80–$250 / hour,2026-12-22
 Legal Expert (Derivatives),legal,$80–$180 / hour,2026-12-22
-Legal Expert (Commodities Trading Law),legal,$80–$180 / hour,2026-12-22
 Musician (Asia),design and media,$8–$264 / task,2026-12-15
 Sr. GPU Programmer,software and engineering,Pay set by the platform,2026-12-15
 "Senior Mechanical Design Engineer — Automotive, Machined Parts and GD&T",engineering and CAD,$100–$200 / hour,2026-12-15
@@ -98,6 +97,7 @@ Legal Expert (Patent Litigation),legal,Pay set by the platform,2026-12-13
 Legal Expert (Tax Law),legal,Pay set by the platform,2026-12-13
 Legal Expert (Food and Drug Law),legal,Pay set by the platform,2026-12-13
 Legal Expert (Sports Law),legal,Pay set by the platform,2026-12-13
+"Media Programmer (Audio, Video, Graphics & 3D)",design and media,$60–$120 / hour,2026-12-11
 Senior Mechanical Design Engineer - Consumer Electronics,engineering and CAD,$100–$200 / hour,2026-12-11
 "Senior Mechanical Design Engineer, Robotics Machined Components",engineering and CAD,$100–$200 / hour,2026-12-11
 Legal Expert (Local Public Agency),legal,Pay set by the platform,2026-12-11
@@ -111,8 +111,8 @@ Legal Expert (Securities Law),legal,Pay set by the platform,2026-12-11
 Legal Expert (Bankruptcy Law),legal,Pay set by the platform,2026-12-11
 Legal Expert (Emerging Company & Venture Capital),legal,Pay set by the platform,2026-12-11
 Legal Expert (Capital Markets Law),legal,Pay set by the platform,2026-12-11
+Legal Expert (Commodities Trading Law),legal,Pay set by the platform,2026-12-11
 Legal Expert (Animal Law),legal,Pay set by the platform,2026-12-11
-"Media Programmer (Audio, Video, Graphics & 3D)",design and media,$60–$120 / hour,2026-12-11
 Musician,design and media,Pay set by the platform,2026-12-10
 Paid Video Recording Opportunity (India),data work,$4.80–$165 / task,2026-12-10
 Software Engineering Specialist,software and engineering,Pay set by the platform,2026-12-10
@@ -127,7 +127,7 @@ Pediatric Clinician,health and medicine,$70–$100 / hour,2026-12-23
 Venture Capital Attorney,legal,$90–$150 / hour,2026-12-23
 Advanced Defense SME,engineering and CAD,$80–$250 / hour,2026-12-23
 Physical Therapist / Fitness Writer,health and medicine,$70 / hour,2026-12-22
-Internal Medicine Physician,health and medicine,$70–$100 / hour,2026-12-22
+Internal Medicine Physician,health and medicine,$70–$115 / hour,2026-12-22
 Family Physician,health and medicine,$70–$115 / hour,2026-12-22
 Veterans Program,business and operations,$50–$100 / hour,2026-12-22
 Senior Physician Adjudicator – Internal/Family Medicine,health and medicine,$80–$115 / hour,2026-12-22
@@ -181,6 +181,5 @@ Paid Data Sourcing Opportunity for US Taxpayers,finance,Pay set by the platform,
 Commodities Finance Expert: AI Markets and Trading Review,finance,$75–$95 / hour,2026-12-09
 Quantitative Finance Expert: AI Trading and Derivatives Review,finance,$75–$150 / hour,2026-12-09
 Financial Crime and AML Expert: AI Compliance Review,finance,$75–$95 / hour,2026-12-09
-Software Engineers: Interview on Product Development Workflows,software and engineering,Pay set by the platform,2026-12-08
 Accounting Professionals: Evaluate AI-Generated Financial Work,finance,$70 / hour,2026-12-08
 Senior Designers & Art Directors: Help Detect AI-Generated Design,design and media,$350 / hour,2026-12-04
