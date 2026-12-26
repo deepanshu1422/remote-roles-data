@@ -1,4 +1,5 @@
 title,field,stated_pay,first_listed
+AI Training Data Contributor (College Students),data work,$10–$15 / hour,2026-12-26
 Generalist AI trainer,business and operations,$21–$45 / hour,2026-12-22
 Paralegal and Law School Students,legal,$50–$100 / hour,2026-12-07
 Professional Shopper,business and operations,$20–$44 / hour,2026-12-25
@@ -32,15 +33,15 @@ Audio & Music Production (Must own MacBook),design and media,$40–$140 / hour,2
 "Hardware Design (Mechanical CAD, CAE, BIM & PCB) (Must own MacBook)",engineering and CAD,$40–$140 / hour,2026-12-23
 "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)",design and media,$40–$140 / hour,2026-12-23
 "Chip Design (EDA, RTL, Analog & FPGA) (Must own MacBook)",engineering and CAD,$40–$140 / hour,2026-12-23
-Outpatient Coder,health and medicine,$50–$70 / hour,2026-12-23
 "Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)",science and research,$40–$140 / hour,2026-12-23
+Outpatient Coder,health and medicine,$50–$70 / hour,2026-12-23
 Inpatient Coder,health and medicine,$50–$70 / hour,2026-12-23
 Mechanical Engineer,engineering and CAD,$90–$120 / hour,2026-12-23
 Electrical Engineer,engineering and CAD,$90–$120 / hour,2026-12-23
 Chip Design Engineer,engineering and CAD,$100–$150 / hour,2026-12-23
 ML Engineer,software and engineering,$60–$120 / hour,2026-12-22
-CUDA Engineering Expert,software and engineering,$60–$120 / hour,2026-12-22
 Litigation Experts,legal,$130 / hour,2026-12-22
+CUDA Engineering Expert,software and engineering,$60–$120 / hour,2026-12-22
 HR & Staffing Experts,HR and recruiting,$100 / hour,2026-12-22
 Investment Banking Experts,finance,$150 / hour,2026-12-22
 Insurance Experts,finance,$95 / hour,2026-12-22
@@ -56,24 +57,24 @@ Open Source Maintainer / Core Contributor – Software Engineer,software and eng
 Higher Education Experts,teaching and tutoring,$130 / hour,2026-12-22
 Nutrition & Dietary Habits Annotator,health and medicine,$70 / hour,2026-12-22
 Sleep Annotator,health and medicine,$90–$150 / hour,2026-12-22
-UI/UX Designer,design and media,"$160,000–$250,000 / year",2026-12-22
 Law Expert,legal,$120 / hour,2026-12-22
+UI/UX Designer,design and media,"$160,000–$250,000 / year",2026-12-22
 "Software Engineer, Product Engineering",software and engineering,"$200,000–$300,000 / year",2026-12-22
 Frontend Engineer,software and engineering,$65–$120 / hour,2026-12-22
-Full Stack Developer,software and engineering,$65–$120 / hour,2026-12-22
 Music Production Expert - Urdu,design and media,$11–$19 / hour,2026-12-22
-Software Developer,software and engineering,$65–$120 / hour,2026-12-22
+Full Stack Developer,software and engineering,$65–$120 / hour,2026-12-22
 Investment Banking Expert,finance,$110 / hour,2026-12-22
+Software Developer,software and engineering,$65–$120 / hour,2026-12-22
 Backend Engineer,software and engineering,$65–$120 / hour,2026-12-22
-Competitive Data Scientist (Kaggle),data work,$60–$120 / hour,2026-12-22
 Music Production Expert - Telugu,design and media,$11–$19 / hour,2026-12-22
+Competitive Data Scientist (Kaggle),data work,$60–$120 / hour,2026-12-22
 Music Production Expert - Punjabi,design and media,$11–$19 / hour,2026-12-22
-Lead Solutions Architect,software and engineering,"$300,000–$500,000 / year",2026-12-22
 Voice Actor: CX Agent Voice Cloning (Dutch),design and media,$50–$70 / hour,2026-12-22
-Corporate Finance & Financial Modeling Expert,finance,$60–$120 / hour,2026-12-22
+Lead Solutions Architect,software and engineering,"$300,000–$500,000 / year",2026-12-22
 "MLOps Engineer, LLM Performance (Kernels, Profiling, Serving)",software and engineering,$90–$120 / hour,2026-12-22
-Executive Presentation Strategy Expert (Business & Technical),business and operations,$110–$300 / hour,2026-12-22
+Corporate Finance & Financial Modeling Expert,finance,$60–$120 / hour,2026-12-22
 Music Production Expert - Mandarin Chinese,design and media,$18–$54 / hour,2026-12-22
+Executive Presentation Strategy Expert (Business & Technical),business and operations,$110–$300 / hour,2026-12-22
 Mechanical Design Engineer — Aerospace CNC Parts,engineering and CAD,$90–$155 / hour,2026-12-22
 Medical Writer (Pharmaceutical),health and medicine,$30–$60 / hour,2026-12-22
 Accounting Expert,finance,$95 / hour,2026-12-22
@@ -86,7 +87,6 @@ Associate Forward Deployed Engineer (aFDE),software and engineering,$40–$60 / 
 FreeCAD Design Expert,engineering and CAD,$60–$90 / hour,2026-12-22
 Mechanical CAD Design Expert,engineering and CAD,$60–$90 / hour,2026-12-22
 Directional Surveyor / Drilling Engineer (Magnetic Single-Shot and Multi-Shot Film),engineering and CAD,$20–$60 / hour,2026-12-22
-FP&A Analyst,finance,"$180,000–$240,000 / year",2026-12-22
 Musician (Asia),design and media,$8–$264 / task,2026-12-15
 Sr. GPU Programmer,software and engineering,Pay set by the platform,2026-12-15
 "Senior Mechanical Design Engineer — Automotive, Machined Parts and GD&T",engineering and CAD,$100–$200 / hour,2026-12-15
