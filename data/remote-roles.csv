@@ -1,7 +1,61 @@
 title,field,stated_pay,first_listed
+Application Users - Blender on Windows - Generalist,software and engineering,$30–$40 / hour,2026-12-28
+"3D Generalist: Modeling, Rigging & Animation (AI Evaluation)",design and media,$70–$120 / hour,2026-12-28
 AI Training Data Contributor (College Students),data work,$10–$15 / hour,2026-12-26
 Generalist AI trainer,business and operations,$21–$45 / hour,2026-12-22
-Paralegal and Law School Students,legal,$50–$100 / hour,2026-12-07
+Business Operations / Knowledge Work Specialist,business and operations,$50–$80 / hour,2026-12-28
+Clinical / Health Domain Expert,health and medicine,$90–$150 / hour,2026-12-28
+Scientific / ML Engineer,software and engineering,$90–$140 / hour,2026-12-28
+Finance Domain Expert,finance,$80–$120 / hour,2026-12-28
+Mechanical / CAD Engineer,engineering and CAD,$60–$100 / hour,2026-12-28
+Customer Service / E-commerce Specialist,customer support,$40–$60 / hour,2026-12-28
+Formal Mathematics Specialist (Lean / Coq / Isabelle),science and research,$80–$130 / hour,2026-12-28
+Responsible AI / Security Specialist,software and engineering,$90–$140 / hour,2026-12-28
+DevOps / Infrastructure Engineer,software and engineering,$80–$120 / hour,2026-12-28
+Software Engineer (Foundational),software and engineering,$80–$120 / hour,2026-12-28
+Electrical Test Automation Engineer,engineering and CAD,$70–$85 / hour,2026-12-28
+Electrical Design Specialist,engineering and CAD,$70–$85 / hour,2026-12-28
+Radio Frequency and Electromagnetic Engineering Expert,software and engineering,$80–$95 / hour,2026-12-28
+Lifestyle & Travel Concierge Expert,customer support,$65 / hour,2026-12-28
+HR Expert,HR and recruiting,$95 / hour,2026-12-28
+"Economics Research Consultant, Empirical Economics",finance,$80–$95 / hour,2026-12-28
+Outlook Expert — Services,business and operations,$70–$100 / hour,2026-12-28
+Outlook Expert — Legal,legal,$70–$100 / hour,2026-12-28
+Outlook Expert — Finance,finance,$70–$100 / hour,2026-12-28
+Outlook Expert — Sales,marketing,$70–$100 / hour,2026-12-28
+Insurance Agency Operations & Finance Leader – Paid Research Interview,finance,$380 / task,2026-12-28
+Program Lead,business and operations,$45–$70 / hour,2026-12-28
+Application Users - Linux Ubuntu 24.04 Expert - Professionals,software and engineering,$60–$70 / hour,2026-12-28
+Application Users - macOS Sonoma 14.5 Expert - Professionals,software and engineering,$60–$70 / hour,2026-12-28
+Application Users - Windows 11 Professional Expert - Professionals,software and engineering,$60–$70 / hour,2026-12-28
+Application Users - Excel on macOS - Professionals,software and engineering,$60–$70 / hour,2026-12-28
+Genomics & Cell Biology Specialist,science and research,$70–$100 / hour,2026-12-28
+"Drug Discovery Specialist, Pharmacology & ADME/Tox",health and medicine,$70–$100 / hour,2026-12-28
+"Chemistry Specialist, Synthetic & Analytical Chemistry",science and research,$70–$100 / hour,2026-12-28
+Application Users - EViews on Windows - STEM,software and engineering,$45–$55 / hour,2026-12-28
+Application Users - MATLAB on Windows - STEM,software and engineering,$45–$55 / hour,2026-12-28
+Application Users - Vivado on Windows - STEM,software and engineering,$45–$55 / hour,2026-12-28
+Application Users - SolidWorks Premium on Windows - STEM,software and engineering,$45–$55 / hour,2026-12-28
+Application Users - Android Studio on macOS - Code,software and engineering,$55–$65 / hour,2026-12-28
+Application Users - Inventor Professional on Windows - STEM,software and engineering,$45–$55 / hour,2026-12-28
+Sales and Marketing Expert,marketing,$60–$70 / hour,2026-12-28
+Staff Oracle Fusion Procure-to-Pay & Fixed Assets Lead,finance,$85–$90 / hour,2026-12-28
+"Senior Oracle EPM Cloud Implementation Lead (FCCS, ARCS, EDMCS)",software and engineering,$115–$120 / hour,2026-12-28
+Staff Oracle Fusion Order-to-Cash Lead (Subscription Billing Integration),finance,$95–$100 / hour,2026-12-28
+"Staff Oracle Fusion Financials Lead, Record to Report & Accounting Hub",finance,$90–$100 / hour,2026-12-28
+Senior Boomi & Oracle Cloud ERP Integration Lead,software and engineering,$90–$100 / hour,2026-12-28
+Senior Game Designer (AI Prototyping),design and media,$80–$110 / hour,2026-12-28
+Senior 3D Creative Technologist (Real-time 3D and Web),design and media,$80–$110 / hour,2026-12-28
+Music Producer & Audio Post Specialist (AI Evaluation),design and media,$70–$120 / hour,2026-12-28
+Architectural & Interior Visualization Specialist (AI Evaluation),software and engineering,$70–$120 / hour,2026-12-28
+"Editorial, Deck & Document Designer (AI Evaluation)",design and media,$70–$120 / hour,2026-12-28
+Brand & Advertising Art Director (AI Evaluation),design and media,$70–$120 / hour,2026-12-28
+Senior Motion Designer & Creative Technologist (AI Evaluation),design and media,$70–$120 / hour,2026-12-28
+Commercial Video Editor & Post-Production Lead (AI Evaluation),design and media,$70–$120 / hour,2026-12-28
+Electrical Engineer,engineering and CAD,$80–$120 / hour,2026-12-28
+Security Researcher,software and engineering,$85 / hour,2026-12-28
+Weaving Drafts Expert,engineering and CAD,$70 / hour,2026-12-28
+Embedded Systems / Kernel Engineer,software and engineering,$100–$150 / hour,2026-12-28
 Professional Shopper,business and operations,$20–$44 / hour,2026-12-25
 Legal Expert - Antitrust and Competition,legal,$130 / hour,2026-12-25
 Medical Coder (CCS / CIC),health and medicine,$50–$70 / hour,2026-12-24
@@ -40,11 +94,11 @@ Mechanical Engineer,engineering and CAD,$90–$120 / hour,2026-12-23
 Electrical Engineer,engineering and CAD,$90–$120 / hour,2026-12-23
 Chip Design Engineer,engineering and CAD,$100–$150 / hour,2026-12-23
 ML Engineer,software and engineering,$60–$120 / hour,2026-12-22
-Litigation Experts,legal,$130 / hour,2026-12-22
+Investment Banking Experts,finance,$150 / hour,2026-12-22
 CUDA Engineering Expert,software and engineering,$60–$120 / hour,2026-12-22
 HR & Staffing Experts,HR and recruiting,$100 / hour,2026-12-22
-Investment Banking Experts,finance,$150 / hour,2026-12-22
 Insurance Experts,finance,$95 / hour,2026-12-22
+Litigation Experts,legal,$130 / hour,2026-12-22
 Public Health Experts,health and medicine,$130 / hour,2026-12-22
 Chemical Engineering Experts,engineering and CAD,$105 / hour,2026-12-22
 Data Science Experts,science and research,$120 / hour,2026-12-22
@@ -53,27 +107,26 @@ Autodesk Fusion CAM Expert,engineering and CAD,$60–$120 / hour,2026-12-22
 CAM Programmer (Autodesk Fusion),engineering and CAD,$80–$120 / hour,2026-12-22
 Open Source Maintainer / Core Contributor – Software Engineer,software and engineering,$150 / hour,2026-12-22
 "Senior Software Engineer, Backend (Node.js, TypeScript, Rust)",software and engineering,$50–$80 / hour,2026-12-22
-"Film & Video Craft Expert (Camera, VFX, Editing & Performance)",design and media,$70–$100 / hour,2026-12-22
 Higher Education Experts,teaching and tutoring,$130 / hour,2026-12-22
-Nutrition & Dietary Habits Annotator,health and medicine,$70 / hour,2026-12-22
 Sleep Annotator,health and medicine,$90–$150 / hour,2026-12-22
 Law Expert,legal,$120 / hour,2026-12-22
+Nutrition & Dietary Habits Annotator,health and medicine,$70 / hour,2026-12-22
 UI/UX Designer,design and media,"$160,000–$250,000 / year",2026-12-22
 "Software Engineer, Product Engineering",software and engineering,"$200,000–$300,000 / year",2026-12-22
-Frontend Engineer,software and engineering,$65–$120 / hour,2026-12-22
 Music Production Expert - Urdu,design and media,$11–$19 / hour,2026-12-22
-Full Stack Developer,software and engineering,$65–$120 / hour,2026-12-22
+Frontend Engineer,software and engineering,$65–$120 / hour,2026-12-22
 Investment Banking Expert,finance,$110 / hour,2026-12-22
+Full Stack Developer,software and engineering,$65–$120 / hour,2026-12-22
 Software Developer,software and engineering,$65–$120 / hour,2026-12-22
-Backend Engineer,software and engineering,$65–$120 / hour,2026-12-22
 Music Production Expert - Telugu,design and media,$11–$19 / hour,2026-12-22
-Competitive Data Scientist (Kaggle),data work,$60–$120 / hour,2026-12-22
+Backend Engineer,software and engineering,$65–$120 / hour,2026-12-22
 Music Production Expert - Punjabi,design and media,$11–$19 / hour,2026-12-22
+Competitive Data Scientist (Kaggle),data work,$60–$120 / hour,2026-12-22
 Voice Actor: CX Agent Voice Cloning (Dutch),design and media,$50–$70 / hour,2026-12-22
-Lead Solutions Architect,software and engineering,"$300,000–$500,000 / year",2026-12-22
 "MLOps Engineer, LLM Performance (Kernels, Profiling, Serving)",software and engineering,$90–$120 / hour,2026-12-22
-Corporate Finance & Financial Modeling Expert,finance,$60–$120 / hour,2026-12-22
+Lead Solutions Architect,software and engineering,"$300,000–$500,000 / year",2026-12-22
 Music Production Expert - Mandarin Chinese,design and media,$18–$54 / hour,2026-12-22
+Corporate Finance & Financial Modeling Expert,finance,$60–$120 / hour,2026-12-22
 Executive Presentation Strategy Expert (Business & Technical),business and operations,$110–$300 / hour,2026-12-22
 Mechanical Design Engineer — Aerospace CNC Parts,engineering and CAD,$90–$155 / hour,2026-12-22
 Medical Writer (Pharmaceutical),health and medicine,$30–$60 / hour,2026-12-22
@@ -118,6 +171,9 @@ Paid Video Recording Opportunity (India),data work,$4.80–$165 / task,2026-12-1
 Software Engineering Specialist,software and engineering,Pay set by the platform,2026-12-10
 Video Data Collector (Insta360 X-series),data work,Pay set by the platform,2026-12-10
 Senior Designer,design and media,Pay set by the platform,2026-12-09
+Oncologist (Attending),health and medicine,$400–$470 / hour,2026-12-28
+Multilingual Primary Care Physician (MD) — Clinical Documentation & AI Evaluation,health and medicine,$170–$190 / hour,2026-12-28
+Oncology Fellow,health and medicine,$250–$300 / hour,2026-12-28
 Family Medicine Physician (MD),health and medicine,$100–$120 / hour,2026-12-24
 Funds Attorney,legal,$90–$150 / hour,2026-12-24
 "Strategic Project Lead, MD/Health",health and medicine,"$400,000–$550,000 / year",2026-12-23
@@ -142,7 +198,6 @@ Primary Care Physician,health and medicine,Pay set by the platform,2026-12-17
 AFSIM Engineer,software and engineering,$150–$250 / hour,2026-12-15
 General Physician,health and medicine,Pay set by the platform,2026-12-15
 Hospitalist Physician | Locum Tenens,health and medicine,$100–120 USD / hour,2026-12-08
-"Attorney, Legal Research and Analysis Expert",legal,$80–$150 / hour,2026-12-07
 Data-Video Generalist (US-based),design and media,$13–$15 / hour,2026-12-22
 Video Data Entry Specialist (LATAM),design and media,$6 / hour,2026-12-22
 Gravador(a) de Vídeos em Casa,data work,$6 / hour,2026-12-25
