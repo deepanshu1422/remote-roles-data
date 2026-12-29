@@ -3,7 +3,7 @@
 An open, daily-updated dataset of remote roles listed on [Job Hunt Daily](https://jobhuntdaily.com), with the field and the pay each listing states. Useful for anyone studying what remote AI-training and expert work pays, how it shifts over time, or which fields are hiring.
 
 - Source: [jobhuntdaily.com/remote-jobs](https://jobhuntdaily.com/remote-jobs) (each role there also shows which countries can apply)
-- Updated: 2026-12-29 (234 open roles)
+- Updated: 2026-12-29 (236 open roles)
 - Snapshots: one file per day in `data/snapshots/` since 2026-12-24 (6 so far)
 - License: CC BY 4.0. Please credit "Job Hunt Daily (jobhuntdaily.com)".
 
@@ -17,7 +17,7 @@ Median of the low and high ends of the stated hourly pay range, per field.
 | design and media | 35 | $23 | $110 |
 | health and medicine | 31 | $70 | $115 |
 | engineering and CAD | 27 | $80 | $120 |
-| data work | 22 | $8 | $165 |
+| data work | 24 | $8 | $165 |
 | finance | 22 | $77.5 | $100 |
 | legal | 20 | $105 | $130 |
 | science and research | 11 | $60 | $120 |
