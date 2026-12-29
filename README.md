@@ -3,11 +3,11 @@
 An open, daily-updated dataset of remote roles listed on [Job Hunt Daily](https://jobhuntdaily.com), with the field and the pay each listing states. Useful for anyone studying what remote AI-training and expert work pays, how it shifts over time, or which fields are hiring.
 
 - Source: [jobhuntdaily.com/remote-jobs](https://jobhuntdaily.com/remote-jobs) (each role there also shows which countries can apply)
-- Updated: 2026-12-28 (232 open roles)
-- Snapshots: one file per day in `data/snapshots/` since 2026-12-24 (5 so far)
+- Updated: 2026-12-29 (232 open roles)
+- Snapshots: one file per day in `data/snapshots/` since 2026-12-24 (6 so far)
 - License: CC BY 4.0. Please credit "Job Hunt Daily (jobhuntdaily.com)".
 
-## Summary (2026-12-28)
+## Summary (2026-12-29)
 
 Median of the low and high ends of the stated hourly pay range, per field.
 
