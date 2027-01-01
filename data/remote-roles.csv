@@ -1,8 +1,6 @@
 title,field,stated_pay,first_listed
 Application Users - Blender on Windows - Generalist,software and engineering,$30–$40 / hour,2026-12-31
 "3D Generalist: Modeling, Rigging & Animation (AI Evaluation)",design and media,$70–$120 / hour,2026-12-31
-AI Training Data Contributor (College Students),data work,$10–$15 / hour,2026-12-26
-Generalist AI trainer,business and operations,$21–$45 / hour,2026-12-22
 Web & Visual Design Expert,design and media,$100–$150 / hour,2026-12-31
 Open Source Maintainer / Core Contributor – Software Engineer,software and engineering,$150 / hour,2026-12-31
 "Senior Software Engineer, Backend (Node.js, TypeScript, Rust)",software and engineering,$50–$80 / hour,2026-12-31
@@ -71,6 +69,7 @@ Application Users - Linux Ubuntu 24.04 Expert - Professionals,software and engin
 Application Users - macOS Sonoma 14.5 Expert - Professionals,software and engineering,$60–$70 / hour,2026-12-31
 Application Users - Windows 11 Professional Expert - Professionals,software and engineering,$60–$70 / hour,2026-12-31
 Application Users - Excel on macOS - Professionals,software and engineering,$60–$70 / hour,2026-12-31
+Senior Fraud Prevention Engineer,software and engineering,Pay set by the platform,2026-12-31
 Software Engineer – AI-Assisted Coding Project (Remote Contract),software and engineering,Pay set by the platform,2026-12-29
 Software Engineer – AI-Assisted Development (Contrato Remoto),software and engineering,Pay set by the platform,2026-12-29
 Software Engineer – AI Coding Project (Remote Contract),software and engineering,Pay set by the platform,2026-12-29
@@ -81,22 +80,8 @@ Legal Expert - White Collar and Government Enforcement,legal,$130 / hour,2026-12
 Forward Deployed Engineer,software and engineering,Pay set by the platform,2026-12-28
 "Robotics Data Collection Specialist (CA, U.S)",data work,$40 / hour,2026-12-26
 Robotics Data Collection Specialist (California),data work,$35 / hour,2026-12-26
-Professional Shopper,business and operations,$20–$44 / hour,2026-12-25
 Legal Expert - Antitrust and Competition,legal,$130 / hour,2026-12-25
-Medical Coder (CCS / CIC),health and medicine,$50–$70 / hour,2026-12-24
-Clinical Psychologist,health and medicine,$50–$70 / hour,2026-12-24
-Materials Science Expert,science and research,$60–$120 / hour,2026-12-24
-AI Trainer (ML Engineering),software and engineering,$60–$120 / hour,2026-12-24
-AI Trainer (Mathematics & Statistics),science and research,$60–$120 / hour,2026-12-24
-GPU Programming Software Engineer,software and engineering,$50–$120 / hour,2026-12-24
-Math Programmer (Lean 4),science and research,$60–$120 / hour,2026-12-24
-Lean 4 Developer,science and research,$60–$120 / hour,2026-12-24
-Mathlib Contributor,science and research,$60–$120 / hour,2026-12-24
-Cybersecurity Expert,software and engineering,$60–$120 / hour,2026-12-24
-"Software Engineer, Mobile App",software and engineering,"$220,000–$350,000 / year",2026-12-24
-5-Axis & Mill-Turn CAM Expert,engineering and CAD,$60–$120 / hour,2026-12-23
-Outpatient Coder,health and medicine,$50–$70 / hour,2026-12-23
-Inpatient Coder,health and medicine,$50–$70 / hour,2026-12-23
+"Software Engineer, Mobile App",software and engineering,Pay set by the platform,2026-12-24
 Mechanical Engineer,engineering and CAD,$90–$120 / hour,2026-12-23
 Electrical Engineer,engineering and CAD,$90–$120 / hour,2026-12-23
 Chip Design Engineer,engineering and CAD,$100–$150 / hour,2026-12-23
@@ -107,32 +92,8 @@ Chemical Engineering Experts,engineering and CAD,$105 / hour,2026-12-22
 Litigation Experts,legal,$130 / hour,2026-12-22
 Public Health Experts,health and medicine,$130 / hour,2026-12-22
 Data Science Experts,science and research,$120 / hour,2026-12-22
-ML Engineer,software and engineering,$60–$120 / hour,2026-12-22
-CUDA Engineering Expert,software and engineering,$60–$120 / hour,2026-12-22
-Manufacturing Specialist (Fusion360 CAM),engineering and CAD,$60–$100 / hour,2026-12-22
-Autodesk Fusion CAM Expert,engineering and CAD,$60–$120 / hour,2026-12-22
-CAM Programmer (Autodesk Fusion),engineering and CAD,$80–$120 / hour,2026-12-22
-UI/UX Designer,design and media,"$160,000–$250,000 / year",2026-12-22
-"Software Engineer, Product Engineering",software and engineering,"$200,000–$300,000 / year",2026-12-22
-Frontend Engineer,software and engineering,$65–$120 / hour,2026-12-22
-Full Stack Developer,software and engineering,$65–$120 / hour,2026-12-22
-Software Developer,software and engineering,$65–$120 / hour,2026-12-22
-Backend Engineer,software and engineering,$65–$120 / hour,2026-12-22
-Competitive Data Scientist (Kaggle),data work,$60–$120 / hour,2026-12-22
-Lead Solutions Architect,software and engineering,"$300,000–$500,000 / year",2026-12-22
-Corporate Finance & Financial Modeling Expert,finance,$60–$120 / hour,2026-12-22
-Executive Presentation Strategy Expert (Business & Technical),business and operations,$110–$300 / hour,2026-12-22
-Mechanical Design Engineer — Aerospace CNC Parts,engineering and CAD,$90–$155 / hour,2026-12-22
-Medical Writer (Pharmaceutical),health and medicine,$30–$60 / hour,2026-12-22
-Recruiter,HR and recruiting,$40–$55 / hour,2026-12-22
-Cybersecurity Challenge Expert (TryHackMe),software and engineering,$60–$120 / hour,2026-12-22
-Audit and Controls Reviewer,finance,$30–$90 / hour,2026-12-22
-"Deployment Strategist, Enterprise AI",software and engineering,"$240,000–$360,000 / year",2026-12-22
-"Engineering Manager, AI Platforms",software and engineering,"$300,000–$450,000 / year",2026-12-22
-Associate Forward Deployed Engineer (aFDE),software and engineering,$40–$60 / hour,2026-12-22
-FreeCAD Design Expert,engineering and CAD,$60–$90 / hour,2026-12-22
-Mechanical CAD Design Expert,engineering and CAD,$60–$90 / hour,2026-12-22
-Directional Surveyor / Drilling Engineer (Magnetic Single-Shot and Multi-Shot Film),engineering and CAD,$20–$60 / hour,2026-12-22
+Lead Solutions Architect,software and engineering,Pay set by the platform,2026-12-20
+Medical Writer (Pharmaceutical),health and medicine,Pay set by the platform,2026-12-19
 Musician (Asia),design and media,$8–$264 / task,2026-12-15
 Sr. GPU Programmer,software and engineering,Pay set by the platform,2026-12-15
 "Senior Mechanical Design Engineer — Automotive, Machined Parts and GD&T",engineering and CAD,$100–$200 / hour,2026-12-15
@@ -142,18 +103,6 @@ Legal Expert (Patent Litigation),legal,Pay set by the platform,2026-12-13
 Legal Expert (Tax Law),legal,Pay set by the platform,2026-12-13
 Legal Expert (Food and Drug Law),legal,Pay set by the platform,2026-12-13
 Legal Expert (Sports Law),legal,Pay set by the platform,2026-12-13
-"Media Programmer (Audio, Video, Graphics & 3D)",design and media,$60–$120 / hour,2026-12-11
-Senior Mechanical Design Engineer - Consumer Electronics,engineering and CAD,$100–$200 / hour,2026-12-11
-"Senior Mechanical Design Engineer, Robotics Machined Components",engineering and CAD,$100–$200 / hour,2026-12-11
-Legal Expert (Local Public Agency),legal,Pay set by the platform,2026-12-11
-Legal Expert (Public International Law),legal,Pay set by the platform,2026-12-11
-Legal Expert (Legal Ethics),legal,Pay set by the platform,2026-12-11
-Legal Expert (American Indian Law),legal,Pay set by the platform,2026-12-11
-Video Data Collector (Insta360 X5 or X6 series),data work,Pay set by the platform,2026-12-11
-Legal Expert (Military Law),legal,Pay set by the platform,2026-12-11
-Legal Expert (Space Law),legal,Pay set by the platform,2026-12-11
-Legal Expert (Emerging Company & Venture Capital),legal,Pay set by the platform,2026-12-11
-Legal Expert (Animal Law),legal,Pay set by the platform,2026-12-11
 Physicians: Healthcare Data Review,health and medicine,$150–$300 / hour,2026-12-31
 Oncology Fellow,health and medicine,$250–$300 / hour,2026-12-31
 Oncologist (Attending),health and medicine,$400–$470 / hour,2026-12-31
@@ -162,31 +111,16 @@ Senior U.S. Lawyer,legal,$80-150 / hour,2026-12-30
 U.S. Lawyer,legal,$50-100 / hour,2026-12-30
 Research Scientist (PhD) - AI Research Task Reviewer,science and research,Pay set by the platform,2026-12-29
 Engineering PhD,software and engineering,$80–95 / hour,2026-12-28
-Family Medicine Physician (MD),health and medicine,$100–$120 / hour,2026-12-24
-Funds Attorney,legal,$90–$150 / hour,2026-12-24
-"Strategic Project Lead, MD/Health",health and medicine,"$400,000–$550,000 / year",2026-12-23
-Senior Accounting Expert (CPA/EA),finance,$35–$60 / hour,2026-12-23
-Hematology/Oncology Physician,health and medicine,$120–$150 / hour,2026-12-23
-Pediatric Clinician,health and medicine,$70–$100 / hour,2026-12-23
-Venture Capital Attorney,legal,$90–$150 / hour,2026-12-23
-Advanced Defense SME,engineering and CAD,$80–$250 / hour,2026-12-23
+Senior Accounting Expert (CPA/EA),finance,Pay set by the platform,2026-12-23
 Physical Therapist / Fitness Writer,health and medicine,$70 / hour,2026-12-22
-Internal Medicine Physician,health and medicine,$70–$115 / hour,2026-12-22
-Family Physician,health and medicine,$70–$115 / hour,2026-12-22
-Veterans Program,business and operations,$50–$100 / hour,2026-12-22
-Senior Physician Adjudicator – Internal/Family Medicine,health and medicine,$80–$115 / hour,2026-12-22
-Nurse Practitioner/Physician Assistant,health and medicine,$50–$75 / hour,2026-12-22
-Family Medicine Physician,health and medicine,$80–$105 / hour,2026-12-22
-Cleared Recruiter,HR and recruiting,$35–$65 / hour,2026-12-22
-Outpatient Primary Care Physician,health and medicine,$70–$100 / hour,2026-12-22
-UAS and Robotics SME,engineering and CAD,$80–$250 / hour,2026-12-22
-Aircraft and Naval Platform SME,engineering and CAD,$80–$250 / hour,2026-12-22
-Firearms and Ammunition Specialist,engineering and CAD,$80–$250 / hour,2026-12-22
+Internal Medicine Physician,health and medicine,Pay set by the platform,2026-12-21
+Family Physician,health and medicine,Pay set by the platform,2026-12-21
+Senior Physician Adjudicator – Internal/Family Medicine,health and medicine,Pay set by the platform,2026-12-18
+Nurse Practitioner/Physician Assistant,health and medicine,Pay set by the platform,2026-12-18
+Family Medicine Physician,health and medicine,Pay set by the platform,2026-12-18
 Primary Care Physician,health and medicine,Pay set by the platform,2026-12-17
+Outpatient Primary Care Physician,health and medicine,Pay set by the platform,2026-12-17
 AFSIM Engineer,software and engineering,$150–$250 / hour,2026-12-15
-General Physician,health and medicine,Pay set by the platform,2026-12-15
-Data-Video Generalist (US-based),design and media,$13–$15 / hour,2026-12-22
-Video Data Entry Specialist (LATAM),design and media,$6 / hour,2026-12-22
 Music Production Expert - Slovak,design and media,$20–$36 / hour,2026-12-31
 Music Production Expert - Norwegian,design and media,$42–$78 / hour,2026-12-31
 Music Production Expert - Hungarian,design and media,$20–$36 / hour,2026-12-31
@@ -196,14 +130,11 @@ Music Production Expert - Russian,design and media,$35–$49 / hour,2026-12-31
 Music Production Expert - Greek,design and media,$17–$42 / hour,2026-12-31
 Music Production Expert - Vietnamese,design and media,$18 / hour,2026-12-31
 Video Data Collector (France-based),data work,Pay set by the platform,2026-12-28
-Gravador(a) de Vídeos em Casa,data work,$6 / hour,2026-12-25
-"Human Data Manager, U.S. based",data work,$30–$45 / hour,2026-12-23
-Gravador(a) de Vídeos com Smartphone,data work,$6 / hour,2026-12-22
+"Human Data Manager, U.S. based",data work,Pay set by the platform,2026-12-22
 Network Engineers: Usability Test on Technical Documentation,software and engineering,Pay set by the platform,2026-12-21
 Medical Billing Professionals: Interview on Payment Posting Workflows,health and medicine,Pay set by the platform,2026-12-18
-Robotics Data Collection Specialist (US based),data work,$20–$40 / hour,2026-12-16
+Robotics Data Collection Specialist (US based),data work,Pay set by the platform,2026-12-16
 Musician (Mexico),design and media,$8–$264 / task,2026-12-15
 Musician (South Africa),design and media,$8–$264 / task,2026-12-15
 Musician (Europe),design and media,$8–$264 / task,2026-12-15
 Musician (United States),design and media,$8–$264 / task,2026-12-15
-Paid Video Recording Opportunity (Germany),data work,$8–$264 / task,2026-12-11
