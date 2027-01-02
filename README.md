@@ -13,8 +13,8 @@ Median of the low and high ends of the stated hourly pay range, per field.
 
 | Field | Open roles | Median low ($/hr) | Median high ($/hr) |
 |---|---|---|---|
-| software and engineering | 38 | $75 | $82.5 |
-| design and media | 27 | $20 | $110 |
+| software and engineering | 40 | $65 | $80 |
+| design and media | 25 | $20 | $78 |
 | health and medicine | 19 | $110 | $150 |
 | finance | 15 | $95 | $100 |
 | legal | 11 | $120 | $120 |
